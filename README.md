@@ -8,6 +8,8 @@ A single list of side events around NeurIPS 2026 in **Sydney** (main conference)
 
 **Live page:** https://smsnobin77.github.io/neurips26-events/
 
+**483 events** across the three cities. Last updated December 11, 2026.
+
 Link to one city with `#sydney`, `#atlanta` or `#paris`.
 
 ## Contribute
